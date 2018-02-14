@@ -1,0 +1,20 @@
+### Objetivos: 
+- Validar la correcta instalación de la herramienta Ghost en los ambientes de pruebas
+- Explorar la herramienta para familiarizarse con el tema.
+- Crear la primera suite de pruebas automáticas.
+
+### Niveles y tipos:
+- Pruebas de sistema al recibir el código fuente, por medio de pruebas de instalación y despliegue manuales, por cada uno de las personas del equipo de pruebas por medio de la plataforma provista por NODE JS.
+- Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas exploratorias manuales, por cada uno de las personas del equipo de pruebas con un navegador de internet diferente
+- Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end en la herramienta cypress, donde cada persona del equipo realiza una prueba diferente.
+
+### Infraestructura de pruebas
+**Hardware:** 3 equipos portátiles de escritorio de uso profesional
+**Software: **maquina virtual de linux ubuntu, con IDE de pruebas Cypress
+**Recurso Humano:** 3 ingenieros de pruebas
+
+### Calendario
+**Semana 1: **validación y descarga del codigo fuente.
+**Semana 2: **aprendizaje sobre conceptos de pruebas.
+**Semana 3:** socialización y ajuste sobre pruebas estrategia de pruebas
+**Semana 4:** ejecución de niveles y tipos de pruebas
