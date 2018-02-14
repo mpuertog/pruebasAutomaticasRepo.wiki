@@ -1,0 +1,6 @@
+- Aplicación para la creación administración y publicación de blog.
+- Desarrollada con software libre
+- Permite el trabajo colaborativo entre usuarios
+- Calendarizar eventos y contenido
+- Editor amigable para los escritores
+- Responsiva
