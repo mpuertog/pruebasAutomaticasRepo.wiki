@@ -4,6 +4,7 @@
     * [Integrantes][integrantes]
 * [Entregas](#)
     * [Entrega 1]
+        *[Estrategia de Pruebas][estrategia1]
     * [Entrega 2]
     * [Entrega 3]
 
@@ -13,3 +14,4 @@
 [entrega1]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Entrega-1
 [entrega2]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Entrega-2
 [entrega3]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Entrega-3
+[estrategia1]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Estrategia-de-pruebas-entrega-1
