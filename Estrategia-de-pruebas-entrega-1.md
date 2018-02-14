@@ -1,6 +1,6 @@
 ### Objetivos: 
-- Validar la correcta instalación de la herramienta Ghost en los ambientes de pruebas
-- Explorar la herramienta para familiarizarse con el tema.
+- Validar la correcta instalación de la herramienta Ghost en los ambientes de pruebas.
+- Explorar la herramienta para familiarizarse con las funcionalidades e interfaz grafica.
 - Crear la primera suite de pruebas automáticas.
 
 ### Niveles y tipos:
@@ -10,11 +10,11 @@
 
 ### Infraestructura de pruebas
 **Hardware:** 3 equipos portátiles de escritorio de uso profesional
-**Software: **maquina virtual de linux ubuntu, con IDE de pruebas Cypress
+**Software:** maquina virtual de linux ubuntu, con IDE de pruebas Cypress
 **Recurso Humano:** 3 ingenieros de pruebas
 
 ### Calendario
-**Semana 1: **validación y descarga del codigo fuente.
-**Semana 2: **aprendizaje sobre conceptos de pruebas.
+**Semana 1:** validación y descarga del codigo fuente.
+**Semana 2:** aprendizaje sobre conceptos de pruebas.
 **Semana 3:** socialización y ajuste sobre pruebas estrategia de pruebas
 **Semana 4:** ejecución de niveles y tipos de pruebas
