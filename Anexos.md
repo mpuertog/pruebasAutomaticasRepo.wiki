@@ -1,1 +1,1 @@
-# Arquitectura de la herramienta de pruebas
+![Untitled Diagram](C:\Users\JUAN CIFUENTES\Desktop\Maestria\Cuarto semestre\Pruebas automaticas)# Arquitectura de la herramienta de pruebas
