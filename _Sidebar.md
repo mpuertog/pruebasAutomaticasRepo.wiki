@@ -6,6 +6,7 @@
     * [Características del App][caracteristicas1]
     * [Contexto][contexto1]
     * [Estrategia de Pruebas][estrategia1]
+    * [Anexos][anexos]
 
 
 [home]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki
@@ -15,3 +16,4 @@
 [estrategia1]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Estrategia-de-pruebas-entrega-1
 [caracteristicas1]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Caracter%C3%ADsticas-de-la-app-(ghost)
 [contexto1]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Contexto
+[anexos]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki/Anexos
