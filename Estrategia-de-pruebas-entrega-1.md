@@ -1,7 +1,7 @@
 ### Objetivos: 
 - Validar la correcta instalación de la herramienta Ghost en los ambientes de pruebas.
-- Explorar la herramienta para familiarizarse con las funcionalidades e interfaz grafica.
-- Crear la primera suite de pruebas automáticas.
+- Explorar la herramienta para familiarizarse con las funcionalidades e interfaz gráfica.
+- Documentar la primera suite de pruebas automáticas.
 
 ### Niveles y tipos:
 - Pruebas de sistema al recibir el código fuente, por medio de pruebas de instalación y despliegue manuales, por cada uno de las personas del equipo de pruebas por medio de la plataforma provista por NODE JS.
