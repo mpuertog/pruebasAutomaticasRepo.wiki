@@ -1,6 +1,6 @@
 
 
-| Caso de prueba  | Instalación de aplicación |
+| Caso de prueba  | Instalación de aplicación Ghost |
 | ------------- | ------------- |
 | **Código de la prueba**  | CP-0001  |
 | **Nivel**  | N1  |
