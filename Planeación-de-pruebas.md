@@ -1,5 +1,3 @@
-
-
 | Caso de prueba  | Instalación de aplicación Ghost |
 | ------------- | ------------- |
 | **Código de la prueba**  | CP-0001  |
