@@ -4,9 +4,9 @@
 - Documentar la primera suite de pruebas automáticas.
 
 ### Niveles y tipos:
-- Pruebas de sistema al recibir el código fuente, por medio de pruebas de instalación y despliegue manuales, por cada uno de las personas del equipo de pruebas por medio de la plataforma provista por NODE JS.
-- Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas exploratorias manuales, por cada uno de las personas del equipo de pruebas con un navegador de internet diferente.
-- Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end automáticas en la herramienta cypress, donde cada persona del equipo realiza una prueba diferente.
+- **N1:** Pruebas de sistema al recibir el código fuente, por medio de pruebas de instalación y despliegue manuales, por cada uno de las personas del equipo de pruebas por medio de la plataforma provista por NODE JS.
+- **N2:** Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas exploratorias manuales, por cada uno de las personas del equipo de pruebas con un navegador de internet diferente.
+- **N3:** Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end automáticas en la herramienta cypress, donde cada persona del equipo realiza una prueba diferente.
 
 ### Infraestructura de pruebas
 - **Hardware:** 3 equipos portátiles de escritorio de uso profesional.
