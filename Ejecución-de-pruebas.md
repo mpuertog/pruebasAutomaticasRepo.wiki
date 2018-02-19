@@ -3,6 +3,6 @@
 | **Probador**  | Camilo Niño  |
 | **Fecha y hora de inicio**  | 18-02-2018 18:41  |
 | **Pasos**  | 1. Descargar ghost desde https://ghost.org/es/developers/: 2. Leer archivo README.md 3. Instalar el CLI de ghost con el comando npm install -g ghost-cli 4. Visualizar Ghost en el servidor local por la URL: http://localhost:2368/ |
-| **Fecha y hora de fin**  | 18-02-2018 18:41  |
+| **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
 | **Evidencias**  | ![Instalaciòn Ghost](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/Screenshot%20from%202018-02-18%2019-31-22.png) |
