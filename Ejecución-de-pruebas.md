@@ -15,5 +15,5 @@
 | **Pasos**  | 1. Desarrollar lo descrito en la prueba con código CP-002 2. Desplegar la aplicación en el browser mozilla (url URL: http://localhost:2368/) 3.  |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
-| **Evidencias**  | ![Instalaciòn Ghost](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/Screenshot%20from%202018-02-18%2019-31-22.png) |
+| **Evidencias**  | |
 | **Comentarios**  | N/A |
