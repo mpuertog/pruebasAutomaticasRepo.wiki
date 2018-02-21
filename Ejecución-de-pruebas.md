@@ -18,3 +18,13 @@
 | **Evidencia 1**  |![Pantalla Welcome (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-19%23-45-01.png) |
 | **Evidencia 2**  |![Pantalla  Organising your content with tags (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-20%00-01-57.png) |
 | **Comentarios**  | N/A |
+
+| **Código prueba** | CP-003 |
+| ------------- | ------------- |
+| **Probador**  | Miguel Santiago Puerto  |
+| **Fecha y hora de inicio**  | 17-02-2018 15:00  |
+| **Pasos**  | 1.  Iniciar el servidor NodeJS con la aplicación Ghost 2. Iniciar la herramienta Cypress en el directorio de trabajo de Ghost 3. En la consola de Cypress, seleccionar el test ghost_post_install_test.js  4. En la consola de Cypress, seleccionar el test ghost_post_setup_test.js 5. Validar que los resultados obtenidos correspondan a las evidencias tomadas|
+| **Fecha y hora de fin**  | 20-02-2018 22:30  |
+| **Resultados**  | Exito  |
+| **Evidencia**  | [Documento de Evidencias](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/evidencias/Ghost_Evidencias_Etapa1.odt) |
+| **Comentarios**  | N/A |
