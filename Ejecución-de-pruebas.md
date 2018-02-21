@@ -25,7 +25,7 @@
 | **Evidencia**  |![Support Center](https://github.com/mpuertog/pruebasAutomaticasRepo/img/SupportCenter.png) |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
-| **Comentarios**  | N/A |
+| **Comentarios**  | Se realizaron las pruebas en los dos browser (Mozilla y Chrome) |
 
 | **Código prueba** | CP-003 |
 | ------------- | ------------- |
