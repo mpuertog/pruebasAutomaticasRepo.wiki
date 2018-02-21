@@ -14,8 +14,6 @@
 | **Fecha y hora de inicio**  | 19-02-2018 20:00  |
 | **Pasos**  | 1. Desarrollar lo descrito en la prueba con código CP-002.  2. Desplegar la aplicación en el browser mozilla (url URL: http://localhost:2368/) 3. Navegar cada un de los post que presenta la pagina 4.Desplegar la aplicación en el browser chrome (url URL: http://localhost:2368/) 5. Navegar cada un de los post que presenta la pagina |
 |Check Funcionalidades|Funcionalidad  |Check|Evidencia|
-|                     |---------------|-----|---------|
-|                     |Registro       |Ok   |         |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
 | **Evidencia 1**  |![Pantalla Welcome (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-19%23-45-01.png) |
