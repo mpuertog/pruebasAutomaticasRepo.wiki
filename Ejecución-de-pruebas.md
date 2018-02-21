@@ -14,7 +14,7 @@
 | **Fecha y hora de inicio**  | 19-02-2018 20:00  |
 | **Pasos**  | 1. Desarrollar lo descrito en la prueba con código CP-002.  2. Desplegar la aplicación en el browser mozilla (url URL: http://localhost:2368/) 3. Navegar cada un de los post que presenta la pagina 4.Desplegar la aplicación en el browser chrome (url URL: http://localhost:2368/) 5. Navegar cada un de los post que presenta la pagina |
 | **Funcionalidad 'Registro'**  | OK |
-| **Evidencia**  |  |
+| **Evidencia**  |  ![Instalaciòn Ghost](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Registro.png)|
 | **Funcionalidad 'Login'**  | OK |
 | **Evidencia**  |  |
 | **Funcionalidad 'New Story'**  | OK |
