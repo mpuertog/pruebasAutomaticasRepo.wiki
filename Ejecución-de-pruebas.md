@@ -18,9 +18,9 @@
 | **Funcionalidad 'Login'**  | OK |
 | **Evidencia**  |![Login](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Login.png)|
 | **Funcionalidad 'New Story'**  | OK |
-| **Evidencia**  |![New Story](https://github.com/mpuertog/pruebasAutomaticasRepo/img/New Story.png) |
+| **Evidencia**  |![New Story](https://github.com/mpuertog/pruebasAutomaticasRepo/img/New%Story.png) |
 | **Funcionalidad 'Your Profile'**  | OK |
-| **Evidencia**  |![Your Profile](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Your Profile.png) |
+| **Evidencia**  |![Your Profile](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Your%Profile.png) |
 | **Funcionalidad 'Support Center'**  | OK |
 | **Evidencia**  |![Support Center](https://github.com/mpuertog/pruebasAutomaticasRepo/img/SupportCenter.png) |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
