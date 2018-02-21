@@ -16,7 +16,6 @@
 |Check Funcionalidades|Funcionalidad  |Check|Evidencia|
 |                     |---------------|-----|---------|
 |                     |Registro       |Ok   |         |
-
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
 | **Evidencia 1**  |![Pantalla Welcome (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-19%23-45-01.png) |
