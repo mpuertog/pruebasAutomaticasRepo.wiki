@@ -25,8 +25,6 @@
 | **Evidencia**  |  |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
-| **Evidencia 1**  |![Pantalla Welcome (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-19%23-45-01.png) |
-| **Evidencia 2**  |![Pantalla  Organising your content with tags (firefox) ](https://github.com/mpuertog/pruebasAutomaticasRepo/tree/master/img/Screenshot%from%2018-02-20%00-01-57.png) |
 | **Comentarios**  | N/A |
 
 | **Código prueba** | CP-003 |
