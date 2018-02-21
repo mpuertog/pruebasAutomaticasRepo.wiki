@@ -23,7 +23,7 @@
 | ------------- | ------------- |
 | **Probador**  | Miguel Santiago Puerto  |
 | **Fecha y hora de inicio**  | 17-02-2018 15:00  |
-| **Pasos**  | 1.  Iniciar el servidor NodeJS con la aplicación Ghost 2. Iniciar la herramienta Cypress en el directorio de trabajo de Ghost 3. En la consola de Cypress, seleccionar el test ghost_post_install_test.js  4. En la consola de Cypress, seleccionar el test ghost_post_setup_test.js 5. Validar que los resultados obtenidos correspondan a las evidencias tomadas|
+| **Pasos**  | 1.  Iniciar el servidor NodeJS con la aplicación Ghost 2. Iniciar la herramienta Cypress en el directorio de trabajo de Ghost 3. En la consola de Cypress, seleccionar el test [ghost_post_install_test.js](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/ghostTestCypress/cypress/integration/ghost_post_install_test.js)  4. En la consola de Cypress, seleccionar el test [ghost_post_setup_test.js](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/ghostTestCypress/cypress/integration/ghost_post_setup_test.js) 5. Validar que los resultados obtenidos correspondan a las evidencias tomadas|
 | **Fecha y hora de fin**  | 20-02-2018 22:30  |
 | **Resultados**  | Exito  |
 | **Evidencia**  | [Documento de Evidencias](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/evidencias/Ghost_Evidencias_Etapa1.odt) |
