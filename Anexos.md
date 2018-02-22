@@ -1,1 +1,1 @@
-![Diagrama] (https://github.com/mpuertog/pruebasAutomaticasRepo/img/Diagram)
+![Diagrama] (https://github.com/mpuertog/pruebasAutomaticasRepo/img/Diagram.png)
