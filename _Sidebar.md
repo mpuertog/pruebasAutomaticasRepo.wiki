@@ -8,7 +8,7 @@
     * [Estrategia de Pruebas][estrategia1]
     * [Planeación de Pruebas][planeacion1]
     * [Ejecución de Pruebas][ejecucion1]
-    * [Anexos][anexos]
+    * [Arquitectura][anexos]
 
 
 [home]: https://github.com/mpuertog/pruebasAutomaticasRepo/wiki
