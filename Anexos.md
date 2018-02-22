@@ -1,2 +1,1 @@
 ![Diagrama](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Diagram.png)
-![Instalación Ghost](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/img/Screenshot%20from%202018-02-18%2019-31-22.png)
