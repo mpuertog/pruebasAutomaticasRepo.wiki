@@ -14,7 +14,7 @@
 | **Código de la prueba**  | CP-0002  |
 | **Nivel**  | N2  |
 | **Propósito**  | Explorar la aplicación y evidenciar cual es el desempeño de sus diferentes funcionalidades en varios exploradores|
-| **Resultados esperados**  | Visualizar las funcionalidades de aplicación en dferentes browsers |
+| **Resultados esperados**  | Visualizar las funcionalidades de aplicación en diferentes browsers |
 | **Recursos requeridos**  | 1 ingeniero de prueba con máquina virtual|
 | **Esfuerzo estimado**  | 120 minutos  |
 
