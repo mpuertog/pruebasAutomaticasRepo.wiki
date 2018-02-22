@@ -14,15 +14,15 @@
 | **Fecha y hora de inicio**  | 19-02-2018 20:00  |
 | **Pasos**  | 1. Desarrollar lo descrito en la prueba con código CP-002.  2. Desplegar la aplicación en el browser mozilla (url URL: http://localhost:2368/) 3. Navegar cada un de los post que presenta la pagina 4.Desplegar la aplicación en el browser chrome (url URL: http://localhost:2368/) 5. Navegar cada un de los post que presenta la pagina |
 | **Funcionalidad 'Registro'**  | OK |
-| **Evidencia**  | ![ Registro](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Registro.png)|
+| **Evidencia**  | ![Registro](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Registro.png)|
 | **Funcionalidad 'Login'**  | OK |
-| **Evidencia**  | ![ Login](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Login.png)|
+| **Evidencia**  | ![Login](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Login.png)|
 | **Funcionalidad 'New Story'**  | OK |
-| **Evidencia**  | ![ New Story](https://github.com/mpuertog/pruebasAutomaticasRepo/img/New%Story.png) |
+| **Evidencia**  | ![New Story](https://github.com/mpuertog/pruebasAutomaticasRepo/img/New%Story.png) |
 | **Funcionalidad 'Your Profile'**  | OK |
-| **Evidencia**  | ![ Your Profile](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Your%Profile.png) |
+| **Evidencia**  | ![Your Profile](https://github.com/mpuertog/pruebasAutomaticasRepo/img/Your%Profile.png) |
 | **Funcionalidad 'Support Center'**  | OK |
-| **Evidencia**  | ![ Support Center](https://github.com/mpuertog/pruebasAutomaticasRepo/img/SupportCenter.png) |
+| **Evidencia**  | ![Support Center](https://github.com/mpuertog/pruebasAutomaticasRepo/img/SupportCenter.png) |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
 | **Resultados**  | Exito  |
 | **Comentarios**  | Se realizaron las pruebas en los dos browser (Mozilla y Chrome) |
