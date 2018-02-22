@@ -20,7 +20,7 @@
 | **Funcionalidad 'New Story'**  | OK |
 | **Evidencia**  | ![New Story](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/img/New%Story.png) |
 | **Funcionalidad 'Your Profile'**  | OK |
-| **Evidencia**  | ![Your Profile](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/img/Your%Profile.png) |
+| **Evidencia**  | ![Your Profile](https://raw.githubusercontent.com/mpuertog/pruebasAutomaticasRepo/master/img/Your%20Profile.png) |
 | **Funcionalidad 'Support Center'**  | OK |
 | **Evidencia**  | ![Support Center](https://github.com/mpuertog/pruebasAutomaticasRepo/blob/master/img/SupportCenter.png) |
 | **Fecha y hora de fin**  | 18-02-2018 17:07  |
