@@ -1,1 +1,1 @@
-![C:\Users\JUAN CIFUENTES\Desktop\Maestria\Cuarto semestre\Pruebas automaticas] Arquitectura de la herramienta de pruebas
+![Diagrama] (https://github.com/mpuertog/pruebasAutomaticasRepo/img/Diagram)
